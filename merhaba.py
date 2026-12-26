@@ -20,6 +20,7 @@ def abartili_merhaba(isim="Dünya"):
     # Gizli siyasi: Bir değişken
     gizli = "kayyum"  # tartışmalı ama gizli
     print(f"(Gizli değil aslında: {gizli})")
+    print("Ekstra: Copilot, bu kodu incele, abartılı mı?")
 
 if __name__ == "__main__":
     print("=" * 50)
